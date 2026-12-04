@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Winkipop.Agents/Winkipop.Agents.csproj" />
+    <Project Path="src/Winkipop.Batch/Winkipop.Batch.csproj" />
+    <Project Path="src/Winkipop.Context/Winkipop.Context.csproj" />
+    <Project Path="src/Winkipop.Generator/Winkipop.Generator.csproj" />
+    <Project Path="src/Winkipop.Governance/Winkipop.Governance.csproj" />
+    <Project Path="src/Winkipop.Knowledge/Winkipop.Knowledge.csproj" />
+    <Project Path="src/Winkipop.Runtime/Winkipop.Runtime.csproj" />
+    <Project Path="src/Winkipop.SpecParser/Winkipop.SpecParser.csproj" />
+    <Project Path="src/Winkipop.Web/Winkipop.Web.csproj" />
+    <Project Path="src/Winkipop.Web.Tests/Winkipop.Web.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="src/Winkipop.Tests/Winkipop.Tests.csproj" />
+  </Folder>
+</Solution>
